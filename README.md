@@ -44,3 +44,13 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=randersonsouzacode&theme=github_dark" height="170" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=randersonsouzacode&theme=github_dark" height="170" />
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/randersonsouzacode/randersonsouzacode/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/randersonsouzacode/randersonsouzacode/output/github-snake.svg" />
+    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/randersonsouzacode/randersonsouzacode/output/github-snake.svg" />
+  </picture>
+</p>
+
+****
